@@ -1,0 +1,115 @@
+==================================================
+           REPORTE GENERAL DE LA LIGA             
+==================================================
+
+--- EQUIPOS REGISTRADOS ---
+ID: 1 | Club: Equipo1 | Categoría: Primera
+ID: 2 | Club: Equipo2 | Categoría: Primera
+ID: 3 | Club: Equipo3 | Categoría: Juvenil
+ID: 4 | Club: Equipo4 | Categoría: Juvenil
+ID: 5 | Club: Equipo5 | Categoría: Primera
+ID: 6 | Club: Equipo6 | Categoría: Primera
+ID: 7 | Club: Equipo7 | Categoría: Juvenil
+ID: 8 | Club: Equipo8 | Categoría: Juvenil
+ID: 9 | Club: Equipo9 | Categoría: Infantil
+ID: 10 | Club: Equipo10 | Categoría: Infantil
+
+--- JUGADORES REGISTRADOS ---
+DNI: 10000001 | Nombre: Apellido1, Nombre1 | Edad: 20 | Equipo: Equipo1 - Primera
+DNI: 10000002 | Nombre: Apellido2, Nombre2 | Edad: 21 | Equipo: Equipo1 - Primera
+DNI: 10000003 | Nombre: Apellido3, Nombre3 | Edad: 22 | Equipo: Equipo1 - Primera
+DNI: 10000004 | Nombre: Apellido4, Nombre4 | Edad: 23 | Equipo: Equipo1 - Primera
+DNI: 10000005 | Nombre: Apellido5, Nombre5 | Edad: 24 | Equipo: Equipo1 - Primera
+DNI: 10000006 | Nombre: Apellido6, Nombre6 | Edad: 25 | Equipo: Equipo1 - Primera
+DNI: 10000007 | Nombre: Apellido7, Nombre7 | Edad: 24 | Equipo: Equipo1 - Primera
+DNI: 10000008 | Nombre: Apellido8, Nombre8 | Edad: 23 | Equipo: Equipo1 - Primera
+DNI: 10000009 | Nombre: Apellido9, Nombre9 | Edad: 25 | Equipo: Equipo1 - Primera
+DNI: 20000001 | Nombre: Apellido7, Nombre7 | Edad: 20 | Equipo: Equipo2 - Primera
+DNI: 20000002 | Nombre: Apellido8, Nombre8 | Edad: 21 | Equipo: Equipo2 - Primera
+DNI: 20000003 | Nombre: Apellido9, Nombre9 | Edad: 22 | Equipo: Equipo2 - Primera
+DNI: 20000004 | Nombre: Apellido10, Nombre10 | Edad: 23 | Equipo: Equipo2 - Primera
+DNI: 20000005 | Nombre: Apellido11, Nombre11 | Edad: 24 | Equipo: Equipo2 - Primera
+DNI: 20000006 | Nombre: Apellido12, Nombre12 | Edad: 25 | Equipo: Equipo2 - Primera
+DNI: 20000007 | Nombre: Apellido13, Nombre13 | Edad: 25 | Equipo: Equipo2 - Primera
+DNI: 20000008 | Nombre: Apellido14, Nombre14 | Edad: 24 | Equipo: Equipo2 - Primera
+DNI: 20000009 | Nombre: Apellido15, Nombre15 | Edad: 25 | Equipo: Equipo2 - Primera
+DNI: 30000001 | Nombre: Apellido13, Nombre13 | Edad: 16 | Equipo: Equipo3 - Juvenil
+DNI: 30000002 | Nombre: Apellido14, Nombre14 | Edad: 16 | Equipo: Equipo3 - Juvenil
+DNI: 30000003 | Nombre: Apellido15, Nombre15 | Edad: 17 | Equipo: Equipo3 - Juvenil
+DNI: 30000004 | Nombre: Apellido16, Nombre16 | Edad: 17 | Equipo: Equipo3 - Juvenil
+DNI: 30000005 | Nombre: Apellido17, Nombre17 | Edad: 16 | Equipo: Equipo3 - Juvenil
+DNI: 30000006 | Nombre: Apellido18, Nombre18 | Edad: 17 | Equipo: Equipo3 - Juvenil
+DNI: 30000007 | Nombre: Apellido19, Nombre19 | Edad: 17 | Equipo: Equipo3 - Juvenil
+DNI: 30000008 | Nombre: Apellido20, Nombre20 | Edad: 16 | Equipo: Equipo3 - Juvenil
+DNI: 30000009 | Nombre: Apellido21, Nombre21 | Edad: 17 | Equipo: Equipo3 - Juvenil
+DNI: 40000001 | Nombre: Apellido19, Nombre19 | Edad: 16 | Equipo: Equipo4 - Juvenil
+DNI: 40000002 | Nombre: Apellido20, Nombre20 | Edad: 16 | Equipo: Equipo4 - Juvenil
+DNI: 40000003 | Nombre: Apellido21, Nombre21 | Edad: 17 | Equipo: Equipo4 - Juvenil
+DNI: 40000004 | Nombre: Apellido22, Nombre22 | Edad: 17 | Equipo: Equipo4 - Juvenil
+DNI: 40000005 | Nombre: Apellido23, Nombre23 | Edad: 16 | Equipo: Equipo4 - Juvenil
+DNI: 40000006 | Nombre: Apellido24, Nombre24 | Edad: 17 | Equipo: Equipo4 - Juvenil
+DNI: 40000007 | Nombre: Apellido25, Nombre25 | Edad: 17 | Equipo: Equipo4 - Juvenil
+DNI: 40000008 | Nombre: Apellido26, Nombre26 | Edad: 16 | Equipo: Equipo4 - Juvenil
+DNI: 40000009 | Nombre: Apellido27, Nombre27 | Edad: 17 | Equipo: Equipo4 - Juvenil
+DNI: 50000001 | Nombre: Apellido25, Nombre25 | Edad: 20 | Equipo: Equipo5 - Primera
+DNI: 50000002 | Nombre: Apellido26, Nombre26 | Edad: 21 | Equipo: Equipo5 - Primera
+DNI: 50000003 | Nombre: Apellido27, Nombre27 | Edad: 22 | Equipo: Equipo5 - Primera
+DNI: 50000004 | Nombre: Apellido28, Nombre28 | Edad: 23 | Equipo: Equipo5 - Primera
+DNI: 50000005 | Nombre: Apellido29, Nombre29 | Edad: 24 | Equipo: Equipo5 - Primera
+DNI: 50000006 | Nombre: Apellido30, Nombre30 | Edad: 25 | Equipo: Equipo5 - Primera
+DNI: 50000007 | Nombre: Apellido31, Nombre31 | Edad: 25 | Equipo: Equipo5 - Primera
+DNI: 50000008 | Nombre: Apellido32, Nombre32 | Edad: 24 | Equipo: Equipo5 - Primera
+DNI: 50000009 | Nombre: Apellido33, Nombre33 | Edad: 25 | Equipo: Equipo5 - Primera
+DNI: 60000001 | Nombre: Apellido31, Nombre31 | Edad: 20 | Equipo: Equipo6 - Primera
+DNI: 60000002 | Nombre: Apellido32, Nombre32 | Edad: 21 | Equipo: Equipo6 - Primera
+DNI: 60000003 | Nombre: Apellido33, Nombre33 | Edad: 22 | Equipo: Equipo6 - Primera
+DNI: 60000004 | Nombre: Apellido34, Nombre34 | Edad: 23 | Equipo: Equipo6 - Primera
+DNI: 60000005 | Nombre: Apellido35, Nombre35 | Edad: 24 | Equipo: Equipo6 - Primera
+DNI: 60000006 | Nombre: Apellido36, Nombre36 | Edad: 25 | Equipo: Equipo6 - Primera
+DNI: 60000007 | Nombre: Apellido37, Nombre37 | Edad: 25 | Equipo: Equipo6 - Primera
+DNI: 60000008 | Nombre: Apellido38, Nombre38 | Edad: 25 | Equipo: Equipo6 - Primera
+DNI: 60000009 | Nombre: Apellido39, Nombre39 | Edad: 25 | Equipo: Equipo6 - Primera
+DNI: 70000001 | Nombre: Apellido37, Nombre37 | Edad: 16 | Equipo: Equipo7 - Juvenil
+DNI: 70000002 | Nombre: Apellido38, Nombre38 | Edad: 16 | Equipo: Equipo7 - Juvenil
+DNI: 70000003 | Nombre: Apellido39, Nombre39 | Edad: 17 | Equipo: Equipo7 - Juvenil
+DNI: 70000004 | Nombre: Apellido40, Nombre40 | Edad: 17 | Equipo: Equipo7 - Juvenil
+DNI: 70000005 | Nombre: Apellido41, Nombre41 | Edad: 16 | Equipo: Equipo7 - Juvenil
+DNI: 70000006 | Nombre: Apellido42, Nombre42 | Edad: 17 | Equipo: Equipo7 - Juvenil
+DNI: 70000007 | Nombre: Apellido43, Nombre43 | Edad: 17 | Equipo: Equipo7 - Juvenil
+DNI: 70000008 | Nombre: Apellido44, Nombre44 | Edad: 17 | Equipo: Equipo7 - Juvenil
+DNI: 70000009 | Nombre: Apellido45, Nombre45 | Edad: 17 | Equipo: Equipo7 - Juvenil
+DNI: 80000001 | Nombre: Apellido43, Nombre43 | Edad: 16 | Equipo: Equipo8 - Juvenil
+DNI: 80000002 | Nombre: Apellido44, Nombre44 | Edad: 16 | Equipo: Equipo8 - Juvenil
+DNI: 80000003 | Nombre: Apellido45, Nombre45 | Edad: 17 | Equipo: Equipo8 - Juvenil
+DNI: 80000004 | Nombre: Apellido46, Nombre46 | Edad: 17 | Equipo: Equipo8 - Juvenil
+DNI: 80000005 | Nombre: Apellido47, Nombre47 | Edad: 16 | Equipo: Equipo8 - Juvenil
+DNI: 80000006 | Nombre: Apellido48, Nombre48 | Edad: 17 | Equipo: Equipo8 - Juvenil
+DNI: 80000007 | Nombre: Apellido49, Nombre49 | Edad: 17 | Equipo: Equipo8 - Juvenil
+DNI: 80000008 | Nombre: Apellido50, Nombre50 | Edad: 16 | Equipo: Equipo8 - Juvenil
+DNI: 80000009 | Nombre: Apellido51, Nombre52 | Edad: 17 | Equipo: Equipo8 - Juvenil
+DNI: 90000001 | Nombre: Apellido49, Nombre49 | Edad: 10 | Equipo: Equipo9 - Infantil
+DNI: 90000002 | Nombre: Apellido50, Nombre50 | Edad: 11 | Equipo: Equipo9 - Infantil
+DNI: 90000003 | Nombre: Apellido51, Nombre51 | Edad: 9 | Equipo: Equipo9 - Infantil
+DNI: 90000004 | Nombre: Apellido52, Nombre52 | Edad: 12 | Equipo: Equipo9 - Infantil
+DNI: 90000005 | Nombre: Apellido53, Nombre53 | Edad: 8 | Equipo: Equipo9 - Infantil
+DNI: 90000006 | Nombre: Apellido54, Nombre54 | Edad: 10 | Equipo: Equipo9 - Infantil
+DNI: 90000007 | Nombre: Apellido55, Nombre55 | Edad: 10 | Equipo: Equipo9 - Infantil
+DNI: 90000008 | Nombre: Apellido56, Nombre56 | Edad: 10 | Equipo: Equipo9 - Infantil
+DNI: 90000009 | Nombre: Apellido57, Nombre57 | Edad: 10 | Equipo: Equipo9 - Infantil
+DNI: 91000001 | Nombre: Apellido55, Nombre55 | Edad: 11 | Equipo: Equipo10 - Infantil
+DNI: 91000002 | Nombre: Apellido56, Nombre56 | Edad: 10 | Equipo: Equipo10 - Infantil
+DNI: 91000003 | Nombre: Apellido57, Nombre57 | Edad: 9 | Equipo: Equipo10 - Infantil
+DNI: 91000004 | Nombre: Apellido58, Nombre58 | Edad: 12 | Equipo: Equipo10 - Infantil
+DNI: 91000005 | Nombre: Apellido59, Nombre59 | Edad: 8 | Equipo: Equipo10 - Infantil
+DNI: 91000006 | Nombre: Apellido60, Nombre60 | Edad: 11 | Equipo: Equipo10 - Infantil
+DNI: 91000007 | Nombre: Apellido61, Nombre61 | Edad: 11 | Equipo: Equipo10 - Infantil
+DNI: 91000008 | Nombre: Apellido62, Nombre62 | Edad: 11 | Equipo: Equipo10 - Infantil
+DNI: 91000009 | Nombre: Apellido63, Nombre63 | Edad: 11 | Equipo: Equipo10 - Infantil
+
+--- HISTORIAL DE PARTIDOS DISPUTADOS ---
+Fecha: 5/7/2026 12 | Lugar: 12 | Cat: Infantil
+   RESULTADO: Equipo9 - Infantil (2) vs (4) Equipo10 - Infantil
+--------------------------------------------------
+Fecha: 5/7/2026 12 | Lugar: 12 | Cat: Juvenil
+   RESULTADO: Equipo3 - Juvenil (1) vs (4) Equipo4 - Juvenil
+--------------------------------------------------

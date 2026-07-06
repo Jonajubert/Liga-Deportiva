@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LigaDeportiva.App/LigaDeportiva.App.csproj" Id="b7d82d2c-1d1d-43c4-b566-34de48b58695" />
+  <Project Path="LigaDeportiva.Logica/LigaDeportiva.Logica.csproj" Id="b8171484-ac46-43a8-8221-dec4e0a9edde" />
+</Solution>
